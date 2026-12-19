@@ -4,10 +4,9 @@ class Solution:
         n = str(n)
         change = {"0":"0", "1":"1", "6":"9", "8":"8", "9":"6"}
         newnum = ""
-        for i in range(len(n)):
-            if n[i] in change:
-                newnum += change[n[i]]
-                print(newnum)
+        for i in reversed(n):
+            if i in change:
+                newnum += change[i]
             else:
                 return False
-        return True if int(newnum[::-1]) != int(n) else False
+        return True if newnum != n else False
