@@ -10,6 +10,6 @@ class Solution:
                 if ans[s[l]] == 0:
                     del ans[s[l]]
                 l += 1
+            val = max(val, r-l+1)
             r += 1
-            val = max(val, r-l)
         return val
